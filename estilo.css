@@ -1,0 +1,82 @@
+h1,h2{font:normal clamp(58px,7vw,96px)/1 Georgia;letter-spacing:0;display:flex;align-items:center;flex-wrap:wrap;gap:0 .25em}
+h1 svg,h2 svg{max-width:100%;height:auto;display:block}
+h1 svg:last-child{color:#a0282b}
+h1:after{display:none}
+h2{font-size:clamp(39px,10vw,60px);margin:8px 0 22px;text-wrap:balance}
+.cta{display:inline-flex;align-items:center;justify-content:center;background:#98242b;color:#fff9e9;box-shadow:inset 0 0 0 4px #98242b,inset 0 0 0 5px #efc780,0 4px 8px #60202022;border-radius:18px;padding:15px 20px;font:600 16px Georgia}
+.cta span{font:22px Georgia;color:#ffdd97;margin-left:12px}
+.intro .cta{font-size:19px;padding:17px 24px}
+.intro .cta:before{content:'✦';color:#ffdc93;margin-right:12px}
+.cta:active,.tiles button:active{transform:translateY(2px)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 auto 26px}
+.tiles.music{grid-template-columns:repeat(2,1fr)}
+.tiles button{position:relative;background:#fffaf0;border:1px solid #d9c293;border-radius:14px;font:600 20px Georgia;color:#204d40;padding:15px 3px;box-shadow:0 3px 0 #e8d9bd}
+.tiles small{display:block;font:13px Arial;margin-top:6px}
+.tiles button[aria-pressed=true]{background:#174d40;color:#fff8e5;box-shadow:0 3px 0 #0c372e;border-color:#174d40}
+.tiles button[aria-pressed=true]:after{content:'✦';position:absolute;right:6px;top:4px;font-size:13px;color:#ffda88}
+.music svg{width:34px;height:34px;display:block;margin:0 auto 8px;color:#ad7629}
+.music button[aria-pressed=true] svg{color:#ffdb8c}
+@media(max-width:760px){h1{justify-content:center;font-size:14.3vw}.intro p{margin:4px 0 23px}.tiles button{font-size:18px}h2{font-size:10.35vw}.cta{padding:14px 16px}footer button:first-child{padding:8px}}
+@media(max-width:360px){.tiles{gap:7px}.tiles button{font-size:16px}.cta{font-size:14px}}
+@font-face{font-family:Lectura;src:url(PlayfairDisplay_400Regular.ttf)}
+@font-face{font-family:Lectura;src:url(PlayfairDisplay_700Bold.ttf);font-weight:bold}
+@font-face{font-family:Lectura;src:url(PlayfairDisplay_400Regular_Italic.ttf);font-style:italic}
+article p,.intro p{font-family:Lectura,Georgia,serif;line-height:1.58}
+article p{font-size:clamp(20px,2.2vw,23px)}
+.trazo,.cta .trazo,.music .trazo{display:flex;align-items:center;justify-content:center;gap:.22em;font:normal 29px/1 Arial;color:inherit;margin:0;max-width:100%}
+.trazo svg,.music .trazo svg,.music button[aria-pressed=true] .trazo svg{display:block;height:1em;min-width:0;margin:0;color:inherit}
+button .trazo path[stroke="#ffebc5"]{opacity:.45}
+.trazo.fecha{font-size:19px;margin:3px auto 0}
+.tiles button,.tiles button[aria-pressed=true]{box-shadow:none;border-radius:7px;min-width:0;padding:10px 3px}
+.tiles button[aria-pressed=true]:after,.intro .cta:before{content:none}
+.tiles:not(.music) .trazo:not(.fecha){font-size:32px}
+.music .trazo{font-size:clamp(23px,6.8vw,31px)}
+.music button{padding:13px 4px}
+.cta,.intro .cta{border:none;background:none;box-shadow:none;position:relative;isolation:isolate;padding:11px 23px;color:#fff9e9;border-radius:0}
+.cta:before,.intro .cta:before{content:'';position:absolute;inset:0;margin:0;z-index:-1;background:#9f2829;transform:rotate(-1deg);clip-path:polygon(1% 4%,27% 2%,61% 4%,100% 1%,99% 12%,100% 20%,99% 30%,100% 40%,99% 54%,100% 63%,99% 78%,100% 97%,69% 99%,38% 96%,0 100%,1% 83%,0 72%,1% 58%,0 48%,1% 38%,0 24%)}
+.intro .cta .trazo{font-size:clamp(31px,8.7vw,39px);transform:rotate(-1deg)}
+.intro .cta{padding:12px 28px}
+footer button:first-child{padding:9px 0;border-bottom:2px solid #b69660}
+footer .cta{padding:11px 16px}
+footer button .trazo,footer .cta .trazo{font-size:clamp(23px,6.9vw,31px)}
+header .trazo,dialog .trazo{font-size:26px}
+@media(max-width:370px){footer .cta{padding:10px}.intro .cta{padding:11px 16px}}
+@font-face{font-family:Geometrica;src:local("Mysans Regular"),local("Mysans"),local("Mysans-Regular"),url("SpaceGrotesk_400Regular.ttf") format("truetype");font-display:swap}
+@font-face{font-family:Geometrica;src:url("SpaceGrotesk_700Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+article p,.intro p,header,header small{font-family:Geometrica,Arial,sans-serif}
+article p{font-size:clamp(19px,1.7vw,22px);line-height:1.6;overflow-wrap:break-word;margin-block:1em}
+article p i{font-style:normal;color:#922931}
+.intro p{font-size:clamp(18px,5vw,26px);line-height:1.4}
+header small{letter-spacing:.07em}
+.tiles .trazo.fecha{display:flex;justify-content:center;margin:4px auto 0}
+.gozos{max-width:1100px}
+.estribillo{text-align:center;color:#922931;margin-bottom:24px;scroll-margin-top:16px}
+.estribillo p{margin:6px auto}
+.gozos ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 4%;padding:0;list-style:none}
+.gozos li{border-top:1px solid #cfbb93;padding-top:15px}
+.gozos li b{font:700 23px Geometrica,sans-serif;color:#962c2d}
+.gozos li p{font-size:clamp(17px,1.6vw,21px);margin:8px 0;line-height:1.5}
+.gozos li button{color:#942629;font:700 17px Geometrica,sans-serif;padding:10px 14px 10px 0;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:680px){.gozos ol{grid-template-columns:1fr;gap:12px}.gozos li p{font-size:18px}}
+.tiles:not(.music) button{padding:0 2px 10px;overflow:hidden}
+.adorno{display:block;width:100%;height:clamp(43px,10vw,60px);margin:0 auto 5px;color:#b78028}
+.adorno .brillos,.tiles button:nth-child(even) .adorno{color:#246054}
+.tiles button:nth-child(even) .brillos{color:#bb852e}
+.tiles button[aria-pressed=true] .adorno,.tiles button[aria-pressed=true] .adorno .brillos{color:#ffda8b}
+.diaAbierto strong{font:700 16px Geometrica,sans-serif;color:#922931}
+.diaAbierto h3{font:700 clamp(24px,4vw,30px) Geometrica,sans-serif;margin:16px 0}
+.diaAbierto .reflexion{border-top:1px solid #bb934d;margin-top:32px;padding-top:18px}
+.reflexion h3{color:#922931;font-size:23px;margin:0}
+.catalogo{max-width:990px}
+.catalogo .music{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.catalogo .music button{display:flex;align-items:center;flex-direction:column;padding:0 6px 12px;overflow:hidden}
+.catalogo .music .adorno{width:100%;height:48px;margin:0 auto 6px}
+.catalogo .music .trazo{flex-wrap:wrap;gap:0 .19em;font-size:clamp(25px,3.3vw,31px);margin:auto;align-content:center}
+.catalogo .music .trazo svg{flex-shrink:0}
+.reproductor{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:9px;background:#183e38}
+.regreso,.enlaces a{font:700 16px Geometrica,Arial;color:inherit;padding:12px 0;text-decoration:underline;text-underline-offset:4px}
+.regreso{margin:-10px 0 10px}
+.enlaces{display:flex;gap:5px 16px;flex-wrap:wrap;justify-content:space-between;margin-top:12px}
+@media(max-width:700px){.catalogo .music{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.catalogo .music .trazo{font-size:clamp(23px,6.5vw,29px)}.catalogo .music .adorno{height:38px}}
+@media(min-width:701px){.catalogo .music button:last-child:nth-child(3n+1){grid-column:2}}
+.song h3{margin:32px auto 20px;font:700 22px Geometrica,sans-serif}
