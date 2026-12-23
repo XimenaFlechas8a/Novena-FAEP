@@ -6,7 +6,7 @@ body{background:#2c404c;color:#fff6e5;isolation:isolate}
 header,footer{border-color:#eac89355}
 header img{mix-blend-mode:normal;background:white;border-radius:9px;clip-path:none;padding:2px;margin-top:0}
 header small{color:#ffda98;background:transparent}
-h1 svg:last-child,h2,.diaAbierto strong,article p i,.estribillo,.gozos li b,.gozos li button,.spark{color:#ffdb99}
+h1 svg:nth-last-child(-n+2),h2,.diaAbierto strong,article p i,.estribillo,.gozos li b,.gozos li button,.spark{color:#ffdb99}
 .tiles button{background:#233a46ed;color:#fff7e8;border-color:#c5a975;box-shadow:none}
 .tiles button[aria-pressed=true]{background:#ffedca;color:#193543;border-color:#ffe2a4;box-shadow:none}
 .tiles button .adorno,.tiles button:nth-child(even) .adorno,.tiles button .adorno .brillos,.tiles button:nth-child(even) .brillos,.music button svg{color:#efc47d}
