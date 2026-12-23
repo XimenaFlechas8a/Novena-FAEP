@@ -1,5 +1,6 @@
 const letras={
 M:'M1 49V1L11 30L22 1V49',
+f:'M14 5C12 -1 6 1 6 10V49M1 21H12',
 g:'M17 14V49Q17 66 2 58M17 21C0 -4 -6 58 17 39',
 N:'M2 1V49M2 1L21 49V1',
 F:'M2 49V2Q10 1 19 2M2 24H15',
@@ -38,13 +39,13 @@ el.setAttribute('aria-label',label)
 el.innerHTML=label.split(' ').map(word=>{
 let x=5
 const body=Array.from(word).map((ch,i)=>{
-const w=({i:4,í:6,l:4,j:8,m:29,t:15,r:14,J:17})[ch]||(/[A-Z]/.test(ch)?23:18)
+const w=({i:4,í:6,l:4,f:13,j:8,m:29,t:15,r:14,J:17})[ch]||(/[A-Z]/.test(ch)?23:18)
 const path=letras[ch]
 if(!path)throw Error(ch)
 let pos=x;x+=w+9
 let decor=''
 if(!'ocósSzOC'.includes(ch)){
-let y=/[A-Zlb]/.test(ch)?6:19,dx=ch==='d'?17:ch==='t'?6:ch==='j'?7:ch==='a'?17:ch==='J'?16:2
+let y=/[A-Zlbf]/.test(ch)?6:19,dx=ch==='d'?17:(ch==='t'||ch==='f')?6:ch==='j'?7:ch==='a'?17:ch==='J'?16:2
 if(/^[a-zA-Z]$/.test(ch)&&!"AVevI".includes(ch))decor='<path d="M'+dx+' '+y+' q-2 3 0 6t0 6t0 6t0 6" stroke-width=".72" stroke="#ffebc5" opacity=".85"/><circle cx="'+dx+'" cy="'+(y+26)+'" r=".72" fill="#ffebc5"/>'
 }
 return '<g transform="translate('+pos+' '+(i%3-1)+') rotate('+(i%2?1:-1)+')"><path d="'+path+'" stroke="currentColor" stroke-width="6.5"/>'+decor+'</g>'
